@@ -1,0 +1,43 @@
+{
+  "canal_solicitacoes": null,
+  "canal_logs": null,
+  "canal_boas_vindas": null,
+  "canal_hierarquia": "1583355960305385532",
+  "hierarquia_message_id": "1583413229856628850",
+  "cargos_staff": [
+    "1583355958401437822",
+    "1583355958321483924"
+  ],
+  "patentes": [
+    {
+      "nome": "Recruta",
+      "cargo_id": "1583355958363553864",
+      "prefixo": "RCT"
+    },
+    {
+      "nome": "Soldado",
+      "cargo_id": "1583355958363553865",
+      "prefixo": "S.D"
+    },
+    {
+      "nome": "Cabo",
+      "cargo_id": "1583355958363553866",
+      "prefixo": "C.B"
+    }
+  ],
+  "hierarquia": [
+    {
+      "secao": "Alto Comando",
+      "cargos": [
+        {
+          "nome": "N/A",
+          "cargo_id": "1583355958401437816"
+        }
+      ]
+    },
+    {
+      "secao": "Alto Escalão",
+      "cargos": []
+    }
+  ]
+}
